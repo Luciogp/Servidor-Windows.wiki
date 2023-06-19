@@ -9,4 +9,5 @@
 * [Configurações iniciais](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-inicial#configura%C3%A7%C3%B5es-iniciais)
   * [Inserindo nome do servidor](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-inicial#inserindo-nome-do-servidor)
   * [Atualizar data e hora](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-inicial#atualizar-data-e-hora)
+  * [Configuração de IP](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-inicial#configura%C3%A7%C3%A3o-de-ip)
 
