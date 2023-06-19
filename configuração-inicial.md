@@ -13,3 +13,11 @@ Ao clicar vai abrir essa janela como demostrado na foto escolhemos a aba  “int
 Agora verificamos se a opção de sincronização automática está ativa! Caso não esteja é recomendado deixa a mesma ativa 
 ![data e hora](https://github.com/Luciogp/Servidor-Windows/blob/main/data%20e%20hora3.png)
 Agora verificamos se a opção de sincronização automática está ativa! Caso não esteja é recomendado deixa a mesma ativa após isso clicamos em “ok”
+## Configuração de IP
+Agora vamos fazer a configuração de IP em “Server Manager/Local Server vamos em Ethernet<br>
+![IP](https://github.com/Luciogp/Servidor-Windows/blob/main/configurando%20o%20ip.png)<br>
+Agora com um click duplo na placa de rede vai abrir uma janela de informações clicando em Properties <br>
+![IP](https://github.com/Luciogp/Servidor-Windows/blob/main/configurando%20o%20ip2.png)<br>
+Agora irá abrir a janela de Ethernet Properties damos um click duplo em internet Protocol Version 4(TCP/IPv4) para abrirmos as configurações de IP do Windows! Note que as configurações de IP variam de cada rede! No caso da minha usarei essas configurações demostradas na foto. O objetivo aqui é deixar o servidor com IP fixo para atender aos pré-requisitos de serviços que iremos implementar posteriormente!
+![IP](https://github.com/Luciogp/Servidor-Windows/blob/main/configurando%20o%20ip3.png)
+Agora é só da ok para fechar as janelas!
