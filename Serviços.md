@@ -15,4 +15,9 @@ Essa tela é onde escolhermos os serviços a serem instalados, escolhermos a op�
 ![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS5.png)<br>
 Agora escolhermos a opção “Add Features”<br>
 ![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS6.png)<br>
-Nessa tela é apresentado um resumo com os recursos que estamos adicionando<br>
+Note que agora marcou a opção Web Server(ISS) aperte Next
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS7.png)<br>
+Aqui pergunta se você quer adicionar alguma features no nosso caso não será nessesário, aperte em Next<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS8.png)<br>
+Nessa tela é apresentado um resumo com os recursos que estamos adicionando.<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS9.png)
