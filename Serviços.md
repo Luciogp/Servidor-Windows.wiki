@@ -19,5 +19,15 @@ Note que agora marcou a opção Web Server(ISS) aperte Next
 ![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS7.png)<br>
 Aqui pergunta se você quer adicionar alguma features no nosso caso não será nessesário, aperte em Next<br>
 ![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS8.png)<br>
-Nessa tela é apresentado um resumo com os recursos que estamos adicionando.<br>
-![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS9.png)
+Nessa tela é apresentado um resumo com os recursos que estamos adicionando, aperte em Next.<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS9.png)<br>
+Aqui é onde vamos escolher quais recursos vamos instalar junto com nossa função, marquei as funções que iremos utilizar, é só seleciona-las e aperte Next<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS10.png)
+Note que aqui marcaremos também o FTP para instalar junto!<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS11.png)
+Nessa tela apresenta um resumo dos serviços a serem instalados no Windows!  Note que também tem a opção de exportar a configuração, essa exportação é muito útil pois ela gera um relatório de tudo que foi instalado, isso é muito importante para auditoria do sistema.<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS12.png)<br>
+Salvando relatório. 
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS13.png)
+e depois só aperta Install e aguardar a instalação!
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS14.png)
