@@ -1,0 +1,18 @@
+# IIS e FTP
+## ISS
+O IIS fornece um ambiente robusto para hospedar e gerenciar aplicativos e sites baseados em tecnologias web, como HTML, ASP.NET, PHP e outros. Em resumo, o IIS é um serviço do Windows Server que permite hospedar e gerenciar aplicativos e sites web, fornecendo recursos avançados de segurança, escalabilidade e monitoramento.
+
+## FTP
+FTP (File Transfer Protocol) é um protocolo de rede utilizado para transferir arquivos entre um cliente e um servidor. Ele permite que os usuários copiem, movam ou acessem arquivos em servidores remotos por meio de uma conexão FTP.<br>
+Para instalar os serviços vamos em Server Manager na aba a direita vamos em “Manage” e depois em “Add Roles and Features”<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS.png)<br>
+Aqui somos apresentado a uma janela de pré-requisitos! Como já foi feito anteriormente vamos marcar a caixa de dialogo “Skip this page by default” e clicar em “Next”<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS2.png)<br>
+Como a instalação vai ser na maquina local vamos só apertar em “Next”<br>![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS3.png)
+Agora escolhermos o servidor pra configurar! Como na minha rede só tem 1 só apareceu ele.<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS4.png)
+Essa tela é onde escolhermos os serviços a serem instalados, escolhermos a opção “Web Server(ISS)<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS5.png)<br>
+Agora escolhermos a opção “Add Features”<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS6.png)<br>
+Nessa tela é apresentado um resumo com os recursos que estamos adicionando<br>
