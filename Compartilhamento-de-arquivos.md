@@ -6,4 +6,13 @@ Aqui somos apresentado a uma janela de pré-requisitos! Como já foi feito anter
 Como a instalação vai ser na maquina local vamos só apertar em “Next”
 ![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS3.png)
 Agora escolhermos o servidor pra configurar! Como na minha rede só tem 1 só apareceu ele.
-![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS4.png)
+![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS4.png)<br>
+Agora selecionamos as 3 opções como marcado na imagem.
+![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/arquivo.png)<br>
+Aqui não instalaremos nenhuma features só avançar.
+tela de confirmação!
+![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/arquivo3.png)
+instalação finalizada!
+![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/arquivo4.png)
+
+
