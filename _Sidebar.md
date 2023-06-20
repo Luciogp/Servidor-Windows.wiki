@@ -13,4 +13,6 @@
 * [IIS e FTP](https://github.com/Luciogp/Servidor-Windows/wiki/Servi%C3%A7os#iis-e-ftp)
   * [Configuração IIS](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-IIS#configura%C3%A7%C3%A3o-iis)
   * [Criando um certificado SSL auto assinado.](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-IIS#criando--um-certificado-ssl-auto-assinado)
+* [Servidor de arquivos](https://github.com/Luciogp/Servidor-Windows/wiki/Servidor-de-arquivos#servidor-de-arquivos)
+  * [Instalação Servidor de arquivos](https://github.com/Luciogp/Servidor-Windows/wiki/Servidor-de-arquivos#instala%C3%A7%C3%A3o-servidor-de-arquivos)
 
