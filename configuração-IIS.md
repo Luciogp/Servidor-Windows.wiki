@@ -15,3 +15,7 @@ Agora voltamos uma pasta e vamos para a pasta e copiamos a pagina padrão isssta
 ![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf8.png)<br>
 Agora editando o arquivo com bloco de notas para aparecer uma mensagem personalizada.<br>
 ![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf7.png)
+Vou abrir  a porta 8080 no firewall do Windows do  site que acabei de criar.<br>
+![Abrindo portas](https://github.com/Luciogp/Servidor-Windows/blob/main/abrindo%20portas%20(2).gif)
+Agora podemos verificar que nosso site abriu corretamente! Contem alguns erros de fontes, mas o intuito é demonstrar o funcionamento do serviço!
+![Abrindo pagina](https://github.com/Luciogp/Servidor-Windows/blob/main/Capturar.PNG)
