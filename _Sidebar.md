@@ -11,4 +11,6 @@
   * [Atualizar data e hora](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-inicial#atualizar-data-e-hora)
   * [Configuração de IP](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-inicial#configura%C3%A7%C3%A3o-de-ip)
 * [IIS e FTP](https://github.com/Luciogp/Servidor-Windows/wiki/Servi%C3%A7os#iis-e-ftp)
+  * [Configuração IIS](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-IIS#configura%C3%A7%C3%A3o-iis)
+  * [Criando um certificado SSL auto assinado.](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-IIS#criando--um-certificado-ssl-auto-assinado)
 
