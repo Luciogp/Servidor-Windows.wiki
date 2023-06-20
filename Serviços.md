@@ -37,17 +37,5 @@ note que o serviço já apareceu no Server Manager<br>
 ![IIS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS16.png)
 testando o serviço abrindo o endereço IP do servidor em outra máquina.<br>
 ![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS18.png)
-## Criando  um certificado SSL auto assinado.
-Primeiro vamos no menu IIS e escolhemos Server Sertificates.
-![Certificado](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf10.png)
-Após na barra lateral “Actions” escolhermos a opção “Create Self-Signed Certificate.
-Colocamos o nome e escolhemos a opção Web Hosting<br>
-![Certificado](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf11.png)<br>
-![Certificado](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf12.png)<br>
-Primeiro vamos em nosso site na barra lateral e selecionamos ele, depois vamos na barra lateral “Actions” no sub-menu Edit Site escolhermos a opção "bindings. <br>
-![Certificado](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf9.png)
-Aqui podemos notar que o site já não abre mais por problemas de certificados, pois o mesmo foi criado localmente a cunho educativo! E não foi assinado digitalmente!
-![Certificado](https://github.com/Luciogp/Servidor-Windows/blob/main/Captura%20de%20tela%202023-06-20%20162159.png)
-
 
 
