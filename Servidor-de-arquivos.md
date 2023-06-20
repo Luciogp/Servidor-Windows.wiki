@@ -1,4 +1,6 @@
-# Instalação Servidor de arquivos
+# Servidor de arquivos
+Um servidor de arquivos é um dispositivo ou software que gerencia o armazenamento e compartilhamento de arquivos em uma rede de computadores. Ele atua como um repositório centralizado onde os arquivos são armazenados e organizados, permitindo que os usuários acessem, compartilhem e gerenciem esses arquivos de forma eficiente.
+##  Instalação Servidor de arquivos
 Vamos iniciar a instalação do servidor de arquivos no Server Manager vamos na aba Manage e Add Roles and Features conforme figura abaixo.<br>
 ![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/ISS.png)<br>
 Aqui somos apresentado a uma janela de pré-requisitos! Como já foi feito anteriormente vamos marcar a caixa de dialogo “Skip this page by default” e clicar em “Next”
