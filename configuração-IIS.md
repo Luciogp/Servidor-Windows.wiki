@@ -9,3 +9,9 @@ Na barra lateral ao expandir o servidor aparece site ao clicar no mesmo aparece 
 ![IIS](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf4.png)<br>
 Agora colocamos o nome do site e o local dos arquivos. O site padrão fica no local C:\inetpub\wwwroot aqui criaremos uma nova pasta com o nome do site
 ![IIS](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf5.png)
+Agora vamos criar o arquivo index.html indo na barra lateral Actions e clicando em Explore para abrir a pasta do site que estamos criando.
+![IIS](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf6.png)
+Agora voltamos uma pasta e vamos para a pasta e copiamos a pagina padrão issstart e colamos na pasta que criamos, após renomeamos a mesma para index.
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf8.png)<br>
+Agora editando o arquivo com bloco de notas para aparecer uma mensagem personalizada.<br>
+![ISS](https://github.com/Luciogp/Servidor-Windows/blob/main/IIS%20conf7.png)
