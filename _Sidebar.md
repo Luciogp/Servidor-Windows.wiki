@@ -16,4 +16,5 @@
 * [Servidor de arquivos](https://github.com/Luciogp/Servidor-Windows/wiki/Servidor-de-arquivos#servidor-de-arquivos)
   * [Instalação Servidor de arquivos](https://github.com/Luciogp/Servidor-Windows/wiki/Servidor-de-arquivos#instala%C3%A7%C3%A3o-servidor-de-arquivos)
   * [Configurando Pasta](https://github.com/Luciogp/Servidor-Windows/wiki/Configura%C3%A7%C3%A3o-do-servidor-de-arquivos#configurando-pasta)
+  * [Criando Quotas](https://github.com/Luciogp/Servidor-Windows/wiki/Quotas#criando-quotas)
 
