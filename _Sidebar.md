@@ -15,4 +15,5 @@
   * [Criando um certificado SSL auto assinado.](https://github.com/Luciogp/Servidor-Windows/wiki/configura%C3%A7%C3%A3o-IIS#criando--um-certificado-ssl-auto-assinado)
 * [Servidor de arquivos](https://github.com/Luciogp/Servidor-Windows/wiki/Servidor-de-arquivos#servidor-de-arquivos)
   * [Instalação Servidor de arquivos](https://github.com/Luciogp/Servidor-Windows/wiki/Servidor-de-arquivos#instala%C3%A7%C3%A3o-servidor-de-arquivos)
+  * [Configurando Pasta](https://github.com/Luciogp/Servidor-Windows/wiki/Configura%C3%A7%C3%A3o-do-servidor-de-arquivos#configurando-pasta)
 
