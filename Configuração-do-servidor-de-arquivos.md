@@ -23,3 +23,7 @@ Aqui só avançamos pois não usaremos essas funções<br>
 ![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/arquivo16.png)
 Na função Quota não adicionamos nada agora vai ser configurado posteriormente então só avançamos 
 ![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/arquivo21.png)
+Aqui um resumo das configurações 
+![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/arquivo17.png)
+Finalizando a configuração<br>
+![Arquivos](https://github.com/Luciogp/Servidor-Windows/blob/main/arquivo18.png)
