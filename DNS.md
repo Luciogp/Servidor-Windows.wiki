@@ -13,3 +13,4 @@ Escolhendo o nome da zona e após isso só avançamos e concluímos a configura�
 ![DNS](https://github.com/Luciogp/Servidor-Windows/blob/main/DNS6.png)
 realizando um teste 
 ![DNS7](https://github.com/Luciogp/Servidor-Windows/assets/38143874/20a1fd6e-21d0-429e-93fa-9bac1c425115)
+aqui podemos verificar que o mesmo funcionou!
