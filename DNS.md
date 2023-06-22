@@ -4,4 +4,9 @@
 Após a instalação vamos abrir as configurações de DNS indo em gerenciador do serviço depois Ferramentas e DNS
 ![DNS](https://github.com/Luciogp/Servidor-Windows/blob/main/DNS1.png)
 Agora vamos em zona de pesquisa direta e clicamos com o botão direito Nova zona
-![DNS](https://github.com/Luciogp/Servidor-Windows/blob/main/DNS3.png)
+![DNS](https://github.com/Luciogp/Servidor-Windows/blob/main/DNS3.png)<br>
+Escolhendo o nome da zona<br>![DNS](https://github.com/Luciogp/Servidor-Windows/blob/main/DNS4.png)
+Aqui marcamos para criar um novo arquivo de zona
+Escolhendo o nome da zona<br>![DNS](https://github.com/Luciogp/Servidor-Windows/blob/main/DNS5.png)
+aqui só avançamos 
+Escolhendo o nome da zona<br>![DNS](https://github.com/Luciogp/Servidor-Windows/blob/main/DNS6.png)
